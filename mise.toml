@@ -1,0 +1,27 @@
+# 这是一个模板示例文件，需要更具实际项目的配置更改内容并删除此注释
+# mise.toml
+# 标准启动路径：mise run init
+# 标准验证路径：mise run verify
+# 启动应用：mise run dev
+
+[tools]
+# 按需声明项目工具版本，例如：
+node = "22"
+
+# 需要更具具体项目的自动化脚本流程、CI\CD脚本编写tasks
+[tasks.install]
+description = "同步项目依赖"
+run = "npm install"
+
+[tasks.verify]
+description = "运行基础验证；失败时退出码非零"
+run = "npm test"
+
+[tasks.dev]
+description = "启动开发服务器"
+run = "npm run dev"
+
+[tasks.init]
+description = "标准启动路径：安装依赖 + 运行验证，成功后打印启动命令"
+depends = ["install", "verify"]
+run = "echo '启动命令: mise run dev'"

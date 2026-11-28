@@ -16,7 +16,7 @@
     {
       "id": "chat-001",
       "priority": 1,
-      "area": "chat(该任务属于PRD_UserStory.json中的哪个需求)",  
+      "area": "chat",
       "title": "创建新会话",
       "user_visible_behavior": "用户点击 New Chat 后，可以看到一个新的空白对话。",
       "status": "not_started",
